@@ -1,104 +1,59 @@
-<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Pavan+%F0%9F%91%8B;Full-Stack+Engineer;Building+AI+for+Social+Impact;Claude+Corps+Applicant" alt="Typing SVG" />
+# Hi, I'm Siva Venkata Putti 👋
 
-<br/>
+### Software Engineer | QA Enthusiast | Gaming Enthusiast
 
-<p>
+I'm a Software Engineer with experience in full-stack development, software testing, debugging, and quality assurance. I enjoy exploring interactive 3D environments, understanding gameplay mechanics, and identifying unexpected behavior in applications and games.
 
-  <a href="mailto:siva.v.putti@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="http://legal-doc-assistant-naga-pavan-puttis-projects.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=pavanputti&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS" />
-</p>
+## 🎮 Gaming Interests
 
-</div>
+I enjoy playing games across different genres:
 
----
+- **Open-World:** Red Dead Redemption 2, Grand Theft Auto V
+- **Action-Adventure:** The Legend of Zelda: Breath of the Wild
+- **Battle Royale:** PUBG
+- **First-Person Shooter:** Call of Duty
+- **Fighting Games:** Mortal Kombat
 
-### 👨‍💻 About Me
+Interested in gameplay mechanics, visual details, environmental interactions, animations, multiplayer experiences, and game quality.
 
-```python
-pavan = {
-    "name"       : "Siva Venkata Naga Pavan Putti",
-    "education"  : "MS Computer Science — UNC Charlotte",
-    "mission"    : "Building technology that actually helps people",
-    "nonprofit"  : "One Community Global — 500+ global volunteers",
-    "community"  : "NSS health awareness · Rural Andhra Pradesh villages",
-}
-```
+## 🧪 QA & Testing Skills
 
----
+- Functional and regression testing
+- Bug identification and reproduction
+- Software debugging and troubleshooting
+- UI and visual validation
+- Test case execution and issue documentation
+- Unit and integration testing
 
-### 🛠️ Tech Stack
+## 💻 Technical Skills
 
-**Languages**
+**Languages:** Java, JavaScript, TypeScript, Python, C++, SQL
 
-[![Skills](https://skillicons.dev/icons?i=python,ts,js,java,html,css&theme=dark)](https://skillicons.dev)
+**Frontend:** React.js, Angular, HTML5, CSS3
 
-**Frontend**
+**Backend:** Spring Boot, Node.js, Express.js, REST APIs
 
-[![Skills](https://skillicons.dev/icons?i=react,nextjs,angular,tailwind&theme=dark)](https://skillicons.dev)
+**Databases:** PostgreSQL, MySQL, MongoDB
 
-**Backend**
+**Testing:** JUnit, Jest, React Testing Library, Postman
 
-[![Skills](https://skillicons.dev/icons?i=nodejs,spring,flask,django&theme=dark)](https://skillicons.dev)
+**Tools:** Git, GitHub, Docker, Jenkins, AWS
 
-**Databases & Cloud**
+## 💼 Professional Experience
 
-[![Skills](https://skillicons.dev/icons?i=postgres,mongodb,mysql,aws,firebase,docker,vercel&theme=dark)](https://skillicons.dev)
+- **One Community:** Software Engineer – Full-stack development, debugging, testing, and code reviews.
+- **Tata Consultancy Services:** Software Engineer – Java development, API testing, debugging, and application quality.
+- **UPSC Ready:** Software Engineer – Full-stack application development and feature validation.
 
----
+## 🎓 Education
 
-### 🚀 Featured Projects
+**Master of Science in Computer Science**  
+University of North Carolina at Charlotte  
+December 2024
 
-<a href="https://github.com/pavanputti/legal-doc-assistant">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=pavanputti&repo=legal-doc-assistant&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/pavanputti/post-meeting-social-content-generator">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=pavanputti&repo=post-meeting-social-content-generator&theme=tokyonight&hide_border=true" />
-</a>
+## 📫 Connect With Me
 
-<br/><br/>
-
-> 📄 **Legal Document Assistant** — AI-powered legal doc tool for people who can't afford legal help · [Live Demo](http://legal-doc-assistant-naga-pavan-puttis-projects.vercel.app/)
->
-> 🤖 **Post-Meeting Generator** — Auto-generates and posts social content from meeting transcripts to LinkedIn, Twitter/X & Facebook
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=pavanputti&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavanputti&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=pavanputti&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-### 🌱 Community & Impact
-
-| | |
-|---|---|
-| 🏗️ | **One Community Global** — 10+ months building open-source infrastructure for a global sustainability nonprofit |
-| 🤝 | **NSS (National Service Scheme)** — Health & sanitation awareness sessions in rural villages, Andhra Pradesh |
-| 🏆 | **1st Place** — International Plastic Bag Free Day Ideathon 2019 |
-
----
-
-<div align="center">
-
-*"The last mile — making something usable for the person who needs it — matters as much as building it."*
-
-</div>
+- Email: siva.v.putti@gmail.com
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/)
+- GitHub: [My GitHub Profile](https://github.com/)
