@@ -55,5 +55,3 @@ December 2024
 ## 📫 Connect With Me
 
 - Email: siva.v.putti@gmail.com
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/)
-- GitHub: [My GitHub Profile](https://github.com/)
