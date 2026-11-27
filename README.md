@@ -14,7 +14,7 @@ Building applications, breaking things (to fix them), and exploring virtual worl
 
 ## About Me
 
-I'm a software engineer with a Master's in Computer Science from **UNC Charlotte**. I enjoy building full-stack applications, troubleshooting complex issues, testing software, and improving application reliability.
+I'm a software engineer with a Master's in Computer Science from **UNC Charlotte**. I enjoy building full-stack applications, troubleshooting complex issues, testing software, and improving application quality.
 
 - Developing with Java, Spring Boot, React, Angular, and Node.js.
 - Interested in software quality, debugging, and test automation.
@@ -88,6 +88,11 @@ Outside software development, I'm a gamer who enjoys different genres, gameplay 
 - Worked with PostgreSQL and AWS services.
 
 ## Featured Projects
+
+**[Noty](https://github.com/pavanputti/Noty)**  
+TypeScript · React · Cloudflare Workers · Google Drive · MCP
+
+A collaborative notebook for users and AI assistants that runs on Cloudflare Workers with Google Drive synchronization and MCP support.
 
 **Legal Document Assistant**  
 React · JavaScript · Vite · Zustand
